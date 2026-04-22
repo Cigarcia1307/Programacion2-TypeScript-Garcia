@@ -17,6 +17,7 @@ form.addEventListener('submit', (e) =>{
 
     addUser(nuevoUsuario);
 
-    alert("Ususario resgitrado");
+    alert("Usuario registrado");
     form.reset();
+    window.location.href = '/index.html';
 });

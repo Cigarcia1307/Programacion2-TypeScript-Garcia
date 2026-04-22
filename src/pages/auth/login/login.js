@@ -4,11 +4,14 @@ form.addEventListener('submit', (e) => {
     e.preventDefault();
     const email = document.getElementById('email-login').value;
     const password = document.getElementById('password-login').value;
+
     const usuariosGuardados = getUsers();
+
     const usuariosEncontrado = usuariosGuardados.find(u => u.email === email && u.password === password);
     if (usuariosEncontrado) {
         localStorage.setItem('userData', JSON.stringify(usuariosEncontrado));
-        alert("Bienvenido" + usuariosEncontrado.email);
+        alert("Bienvenido: " + usuariosEncontrado.email + " a FOOD STORE");
+        window.location.href = "../../../index.html";
         form.reset();
     }
     else {

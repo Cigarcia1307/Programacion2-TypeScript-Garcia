@@ -10,6 +10,7 @@ form.addEventListener('submit', (e) => {
         rol: 'client',
     };
     addUser(nuevoUsuario);
-    alert("Ususario resgitrado");
+    alert("Usuario registrado");
+    window.location.href = "../login/login.html";
     form.reset();
 });

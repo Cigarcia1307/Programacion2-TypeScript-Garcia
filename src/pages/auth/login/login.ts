@@ -17,7 +17,9 @@ form.addEventListener ('submit', (e) =>{
     
         alert("Bienvenido" + usuariosEncontrado.email);
         form.reset();
+
+        window.location.href = '/index.html';
     } else{
-        alert ("Email incorrecto, ingrese otro email para registrasse")
+        alert ("Email incorrecto, ingrese otro email para registrarse")
     }
 });

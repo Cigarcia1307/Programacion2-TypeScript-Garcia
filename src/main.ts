@@ -6,13 +6,13 @@ const checkSession = () => {
     const ubicacionActual= window .location.pathname;
 
     if (!user && !ubicacionActual.includes('login.html') && !ubicacionActual.includes('registro.html')) {
-    window.location.href ='/src/pages/auth/login/login.html';
+    window.location.href = '/src/pages/auth/login/login.html';
     return;
     }
 
     if (user && user.rol === 'client' && ubicacionActual.includes('/admin/')) {
         alert("No tenés permisos de administrador");
-        window.location.href = '/src/pages/client/home.html';
+        window.location.href = '/index.html';
     } 
 };
 
